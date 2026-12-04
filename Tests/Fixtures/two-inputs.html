@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<title>MultiCopy — проверка нескольких полей</title>
+<style>
+body { font: 17px system-ui; max-width: 640px; margin: 60px auto; padding: 24px; }
+label { display: block; margin: 24px 0; }
+input, textarea, [contenteditable] { display: block; box-sizing: border-box; width: 100%; padding: 12px; margin-top: 8px; border: 1px solid #aaa; border-radius: 10px; font: inherit; }
+:focus { outline: 3px solid #9584ff; }
+</style>
+<h1>Проверка MultiCopy</h1>
+<p>Скопируйте по очереди «Альфа» и «Бета». Вставьте один элемент в первое поле через ⌘⇧V и Enter. Затем щёлкните второе поле, снова нажмите ⌘⇧V и выберите элемент мышью. Повторите несколько раз, включая прокрутку списка.</p>
+<label>Первое поле<input autocomplete="off"></label>
+<label>Второе поле<input autocomplete="off"></label>
+<label>Многострочное поле<textarea></textarea></label>
+<label>Редактор<div contenteditable="true" role="textbox" aria-label="Редактор"></div></label>
+<p>Ожидается: окно открывается при каждом вызове, текст попадает в выбранное поле. Наведение и прокрутка не вызывают скачков списка.</p>
+</html>
